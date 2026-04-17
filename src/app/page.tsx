@@ -1,3 +1,5 @@
+import ReachOutForm from "@/components/ReachOutForm";
+
 export default function Home() {
   const companies = [
     {
@@ -133,6 +135,8 @@ export default function Home() {
             and always sneaks in delightful frontend details that users remember.
           </p>
         </section>
+
+        <ReachOutForm />
       </main>
     </div>
   );
